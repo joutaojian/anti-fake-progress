@@ -2,6 +2,21 @@
 
 遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号用 [SemVer](https://semver.org/lang/zh-CN/)。
 
+## [1.0.1] - 2026-12-14
+
+只有文档与素材，判定逻辑、阈值、命令行为与 1.0.0 完全一致。
+
+### 新增
+
+- `docs/demo.png`：终端审计卡片，内容来自**真实运行输出**（`examples/ledger.demo.json`），不是拼的示意图。
+- `docs/loop.png`：八步陷阱 × 四颗沙子命中矩阵，底部标注死循环回收路径。
+- `docs/render.py`：上述两张图的生成脚本，可随时重跑保持与实现同步。
+
+### 变更
+
+- README 重写：补终端示例图与矩阵图；安装方式扩为三种（DSH skill / 纯命令行 / 其他 agent）；新增五分钟上手、命令参考表、事件类型与记分表、台账格式说明、定时巡检接法、FAQ、开发与自测。
+- 修正 1.0.0 中 README 的安装说明（原为 `cp -r`，改为 `git clone`，与扁平化后的仓库结构一致）。
+
 ## [1.0.0] - 2026-12-14
 
 首个可用版本。
