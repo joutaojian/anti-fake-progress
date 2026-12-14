@@ -1,0 +1,27 @@
+{
+  "mainline": {
+    "name": "独立开发·第一个付费用户",
+    "start": "2026-11-20",
+    "lock_days": 90,
+    "lock_deliverables": 30
+  },
+  "events": [
+    { "date": "2026-11-21", "type": "input", "title": "拆了 10 个同类产品的落地页", "verified": true },
+    { "date": "2026-11-23", "type": "plan", "title": "写了一份 90 天路线图 v1", "verified": true },
+    { "date": "2026-11-27", "type": "delivery", "title": "极简 demo 上线（只有核心功能）", "url": "https://demo.example.com", "verified": true },
+    { "date": "2026-11-28", "type": "feedback", "title": "陌生用户 3 条反馈，其中一条说看不懂", "verified": true },
+    { "date": "2026-11-30", "type": "input", "title": "看完了三篇增长方法论", "verified": true },
+    { "date": "2026-12-02", "type": "plan", "title": "复盘后重写路线图 v2", "verified": true },
+    { "date": "2026-12-03", "type": "input", "title": "研究竞品定价", "verified": true },
+    { "date": "2026-12-05", "type": "input", "title": "搭了一套发布自动化工作流", "verified": true },
+    { "date": "2026-12-08", "type": "input", "title": "听了两期独立开发者播客", "verified": true },
+    { "date": "2026-12-10", "type": "plan", "title": "觉得方向不对，重写路线图 v3", "verified": true },
+    { "date": "2026-12-11", "type": "input", "title": "研究新模型 API 能省多少成本", "verified": true },
+    { "date": "2026-12-12", "type": "input", "title": "收藏了 40 个案例，整理进知识库", "verified": true },
+    { "date": "2026-12-13", "type": "delivery", "title": "感觉上次改完发过了（没留链接）", "verified": false }
+  ],
+  "ideas": [
+    "2026-12-11 做一个 AI 排版工具（锁定期结束后再看）",
+    "2026-12-12 转去做出海工具站"
+  ]
+}

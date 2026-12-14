@@ -1,0 +1,15 @@
+# 个人台账（不要提交）
+.anti-fake-progress/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
